@@ -5,9 +5,10 @@ A central repository documenting completed cybersecurity coursework and ongoing 
 
 All configurations, hostnames, IP addresses, and identifiers shown in this repository have been sanitized for public viewing.
 
-## Current Labs
+* ## Current Labs
 
-* [`endpoint-security/`](./endpoint-security/) — Trellix ePO deployment, ENS configuration, Active Directory integration, Access Protection, Exploit Prevention, Expert Rules, and event log validation.
+* [Trellix ENS Deployment & Detection Rules](./trellix-ens-deployment-detection-rules.md) — Trellix ePO deployment, ENS configuration, Active Directory integration, Access Protection, Exploit Prevention, Expert Rules, and event log validation.
+* [Trellix DLP Policy Design](./trellix-dlp-policy-design.md) — Data Loss Prevention classification, policy design, and incident monitoring.
 
 ## Related Standalone Repositories
 
